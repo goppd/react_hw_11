@@ -1,0 +1,24 @@
+.listOfPost {
+  margin-top: 50px;
+  gap: 25px;
+}
+
+.listOfPost ul {
+  list-style: none;
+  margin-top: 30px;
+}
+
+.listOfPost a {
+  text-decoration: none;
+  color: black;
+}
+
+.btn {
+  margin-top: 50px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: rgb(65, 65, 234);
+  color: white;
+}
